@@ -3,3 +3,4 @@ langchain
 langgraph
 opencv-python
 cryptography
+langgraph
